@@ -54,8 +54,8 @@ weight = 3
     enable = true
     intro = 'Hi, I’m'
     title = 'Neeraj'
-    subtitle = 'I write about data, sound, and practical systems'
-    content = 'This site is my personal knowledge base for notes, ideas, and experiments across data x controls, leadership, and music.'
+    subtitle = 'I write about Data Science x Control Systems, leadership, and some music.'
+    content = 'Welcome to my collection of ideas and opinions.'
     image = '/images/me.png'
     roundImage = true
     [params.hero.button]
@@ -70,9 +70,11 @@ weight = 3
     title = 'About'
     image = '/images/my_photo.jpg'
     content = """
-I’m a curious builder who likes to organize learning in public.
+I am an R&D Professional working as Control engineer cum Data Scientist in Controls domain. I like to see world beyond the immediate technical challenges and explore the intersection of data, control systems, and human factors.
 
-This site gathers my writing across three areas I continue to explore: data x controls, leadership, and music.
+Music is source of creativity in my personality. Music manifests the harmony between structure and creativity. 
+
+This site collects what I’m thinking through in three areas: data x controls, leadership, and music.
 """
     [params.about.skills]
       enable = true
