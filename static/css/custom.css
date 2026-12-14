@@ -11,7 +11,7 @@
 
 /* Theme default is clamp(40px, 8vw, 60px); reduced by 2px */
 body #hero h2 {
-  font-size: clamp(38px, 8vw, 58px);
+  font-size: clamp(38px, calc(8vw - 2px), 58px);
 }
 
 #about .content {

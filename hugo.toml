@@ -74,9 +74,9 @@ I am an R&D Professional working as Control engineer cum Data Scientist in Contr
 
 Music is source of creativity in my personality. Music manifests the harmony between structure and creativity. 
 
-This site collects what I’m thinking through in three areas: data x controls, leadership, and music.
+This site collects my thoughts and insights on data x controls, leadership, and music.
 """
     [params.about.skills]
       enable = true
-      title = 'Focus areas'
-      items = ['Data x Controls', 'Leadership', 'Music']
+      title = 'My Skills'
+      items = ['Wind Turbine/Farm Control', 'State Estimation', 'Uncertainty Quantification', 'Statistical Inference', 'A/B Testing', 'Bayesian Statistics', 'Leadership', 'Music']
