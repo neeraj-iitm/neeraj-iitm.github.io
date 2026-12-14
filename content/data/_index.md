@@ -1,5 +1,5 @@
 ---
-title: "Data"
+title: "Data x Controls"
 description: "Blog posts about data, analysis, and experiments."
 ---
 

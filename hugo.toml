@@ -8,27 +8,22 @@ defaultContentLanguage = 'en'
 defaultContentLanguageInSubdir = false
 
 [[menu.main]]
-name = 'Data'
+name = 'Data x Controls'
 url = '/data'
 weight = 1
 
 [[menu.main]]
-name = 'Music'
-url = '/music'
+name = 'Leadership'
+url = '/management'
 weight = 2
 
 [[menu.main]]
-name = 'Management'
-url = '/management'
+name = 'Music'
+url = '/music'
 weight = 3
 
-[[menu.main]]
-name = 'Wind'
-url = '/wind'
-weight = 4
-
 [params]
-  description = 'Personal website and notes for   data, music, management, and wind.'
+  description = 'Personal website and notes for data x controls, leadership, and music.'
   favicon = '/fav.png'
 
   # Keep the theme's base palette dark as well as its dark-class components.
@@ -60,7 +55,7 @@ weight = 4
     intro = 'Hi, I’m'
     title = 'Neeraj'
     subtitle = 'I write about data, sound, and practical systems'
-    content = 'This site is my personal knowledge base for notes, ideas, and experiments across     data, music, management, and wind.'
+    content = 'This site is my personal knowledge base for notes, ideas, and experiments across data x controls, leadership, and music.'
     image = '/images/me.png'
     roundImage = true
     [params.hero.button]
@@ -77,9 +72,9 @@ weight = 4
     content = """
 I’m a curious builder who likes to organize learning in public.
 
-This site gathers my writing across four areas I continue to explore: data, music, management, and wind.
+This site gathers my writing across three areas I continue to explore: data x controls, leadership, and music.
 """
     [params.about.skills]
       enable = true
       title = 'Focus areas'
-      items = ['Data', 'Music', 'Management', 'Wind']
+      items = ['Data x Controls', 'Leadership', 'Music']
