@@ -13,22 +13,27 @@ Earlier, this was an easy question. You HAD to learn the tool. Maybe you complai
 
 Now you can build a tool in matter of hours. But should you? I use five questions to decide.
 
-**1. How long does learning take, compared to building my picture-perfect version?**
+### **1. How long does learning take, compared to building my picture-perfect version?**
+
 Learning has a fixed one time cost. Building the tool is recurring cost, which increase with time. Agents give the first 80% almost free, but maintenance becomes expensive. If you do this work twice a year, neither option pays back. If it is in your daily workflow, a tool fitting your intuition can return the investment quickly.
 
-**2. Do I know why it works this way?**
+### **2. Do I know why it works this way?**
+
 Legacy tools are full of safety nets. [Chesterton's fence](https://fs.blog/chestertons-fence/) says: don't remove a safety net until you know why it was built. Some of these safety nets come from real physics, some from one customer incident in 2014. When you rebuild the tool, you loose these safety nets. Eventually you have to rebuild these safety nets, and congratulations on reinventing the wheel.
 
-**3. Does anyone else depend on it?**
+### **3. Does anyone else depend on it?**
+
 [Hyrum's law](https://www.hyrumslaw.com/) says that with enough users, every observable behaviour will be depended upon by somebody. Your coworker's script may need the behavior you call a redundancy. If you are the only user, replace freely.
 
-**4. Does it still fit the requirements it serves?**
-This one is quite common. My team has a 1.4 GB repository, out of which only 20 Mb is relevant to me. You see, if legacy tools are shaped around requirements that expired years back, then a rewrite makes sense. But if the requirements are still alive, the awkwardness may be the price of covering them.
+### **4. Does it still fit the requirements it serves?**
 
-**5. Am I sure about the future ROI of my tool?**
+This one is quite common. My team has a 1.4 GB repository, out of which only        20 Mb is relevant to me. You see, if legacy tools are shaped around requirements that expired years back, then a rewrite makes sense. But if the requirements are still alive, the awkwardness may be the price of covering them.
+
+### **5. Am I sure about the future ROI of my tool?**
+
 Your version fits you perfectly today. Will it still fit after two years, when your role changes? Who maintains it when you move on? Be careful, you may not be building an asset. You may be building the next legacy tool.
 
-**Bonus: does the old tool create conversations?**
+#### **Bonus: does the old tool create conversations?**
 "Ask Neeraj, he knows the in and out of this tool."
 
 That sentence is not only about a tool. It is people talking to each other because the tool is complex and full of unexplainable things, and those conversations spread context. If everybody builds a personal tool, the conversations stop, and we get many flavours of the same tool, each understood by one person only. [Conway's law](https://www.melconway.com/Home/Conways_Law.html) works here too: the tools mirror how little the team talks.
